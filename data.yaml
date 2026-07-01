@@ -1,0 +1,15 @@
+
+names:
+  - Paper
+  - Plastic
+  - Glass
+  - Metal
+  - Organic
+  - Electronics
+  - Miscellaneous
+
+nc: 7
+
+train: train/images
+val: valid/images
+test: test/images
